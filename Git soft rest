@@ -1,0 +1,6 @@
+#git soft reset commit
+branch name: mybranch
+
+git reset --soft HEAD~4
+git commit
+git push --force-with-lease origin mybranch
