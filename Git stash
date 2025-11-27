@@ -1,0 +1,47 @@
+📦 Git Stash Commands — Quick Reference
+
+git stash is used to temporarily save uncommitted changes without committing them. This lets you switch branches or pull updates safely.
+
+🎯 Save Changes
+Save tracked changes (default)
+git stash
+
+Save all changes (tracked + untracked)
+git stash -u
+
+Save with a message
+git stash push -m "your message" or git stash save "your message"
+
+📜 List Stashes
+git stash list
+
+🔄 Apply Stash (keep it in stash list)
+git stash apply
+
+Apply a specific stash:
+git stash apply stash@{2}
+
+🚀 Pop Stash (apply + delete)
+git stash pop
+
+Pop a specific stash:
+git stash pop stash@{1}
+
+❌ Delete Stash
+git stash drop stash@{0}
+
+🧹 Clear All Stashes
+git stash clear
+
+📂 Stash Only Specific Files
+git stash push -m "message" path/to/file1 path/to/file2
+
+🔍 View Stash Contents
+Show summary
+git stash show
+
+Show full diff
+git stash show -p
+
+🌿 Create a Branch From a Stash
+git stash branch new-branch-name
