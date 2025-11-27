@@ -1,0 +1,20 @@
+#Some helpful git commands
+
+To force push remote changes to local  -- when used fork
+git remote add upstream <url to upstream repo>
+git fetch upstream
+git checkout master
+git reset --hard upstream/master
+git push origin master --force
+
+Create branch locally
+git checkout -b mybranch
+
+Create branch remotely
+git push origin -b mybranch
+
+Delete branch locally
+git branch -d mybranch
+
+Delete branch remotely
+git push origin --d mybranch
